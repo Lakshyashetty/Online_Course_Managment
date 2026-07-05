@@ -114,7 +114,7 @@ online-course-management/
 <add-your-repository-url-here>
 ![alt text](<./Screenshots/dash.png>)
 - ![alt text](  ./Screenshots/add.png)
--![alt text]( ./Screenshots/edit.png)
+-![alt text]( ../Screenshots/edit.png)
 - ![alt text](./Screenshots/afterEdit.png )   
 - ![alt text](./Screenshots/delete.png)
 - ![alt text](./Screenshots/afterDelete.png)
