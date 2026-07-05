@@ -1,0 +1,15 @@
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.navbar-brand {
+    font-weight: 600;
+}
+
+.table thead th {
+    vertical-align: middle;
+}

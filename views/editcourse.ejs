@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <title>Edit Course</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+        />
+        <link rel="stylesheet" href="/css/style.css" />
+    </head>
+    <body class="bg-light">
+        <nav class="navbar navbar-expand-sm navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="/dashboard">Course Management</a>
+                <div class="d-flex">
+                    <a class="btn btn-light btn-sm me-2" href="/courses">Courses</a>
+                    <a class="btn btn-outline-light btn-sm" href="/logout">Logout</a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container mt-4">
+            <div class="row justify-content-center">
+                <div class="col-md-7">
+                    <div class="card shadow border-0">
+                        <div class="card-body p-4">
+                            <h2 class="text-center text-primary">Edit Course</h2>
+                            <hr />
+                            <form action="/updatecourse/<%= result._id %>?_method=PUT" method="post">
+                                <div class="mb-3">
+                                    <label class="form-label">Course Name</label>
+                                    <input type="text" class="form-control" name="courseName"
+                                        value="<%= result.courseName %>" required />
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Trainer Name</label>
+                                    <input type="text" class="form-control" name="trainerName"
+                                        value="<%= result.trainerName %>" required />
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Duration</label>
+                                    <input type="text" class="form-control" name="duration"
+                                        value="<%= result.duration %>" required />
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Fees</label>
+                                    <input type="number" class="form-control" name="fees"
+                                        value="<%= result.fees %>" required />
+                                </div>
+                                <button type="submit" class="btn btn-primary w-100">Update Course</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
