@@ -111,8 +111,9 @@ online-course-management/
 
 ## GitHub Repository Link
 
-<add-your-repository-url-here>
-![alt text](<dash.png>)
+https://github.com/Lakshyashetty/Online_Course_Managment.git
+
+![alt text](</Screenshots/dash.png>)
 - ![alt text](  ./Screenshots/add.png)
 -![alt text]( ../Screenshots/edit.png)
 - ![alt text](./Screenshots/afterEdit.png )   
